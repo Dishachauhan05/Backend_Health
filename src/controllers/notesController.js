@@ -1,6 +1,6 @@
 import { supabase } from "../config/supabaseClient.js";
 
-// ✅ Save patient data
+
 export const createNote = async (req, res) => {
     try {
         const { text, patient_id } = req.body;
@@ -27,7 +27,7 @@ export const createNote = async (req, res) => {
     }
 };
 
-// ✅ Get patient history
+
 export const getNotes = async (req, res) => {
     try {
         const { patient_id } = req.params;
